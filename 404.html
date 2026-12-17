@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lapa nav atrasta</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0f2b25;color:#f8f4ec;font-family:Georgia,serif;text-align:center;padding:2rem}
+  h1{font-size:clamp(4rem,14vw,9rem);font-weight:300;margin:0;color:#d8bf8f;line-height:1}
+  p{font-size:1.3rem;margin:1rem 0 2rem}
+  a{display:inline-block;border:1px solid #b48d55;padding:1rem 2rem;color:#f8f4ec;text-decoration:none;letter-spacing:.2em;text-transform:uppercase;font:400 .8rem sans-serif}
+  a:hover{background:#b48d55}
+</style>
+</head>
+<body><div><h1>404</h1><p>Šāda lapa nav atrasta.</p><a id="home" href="./">Uz sākumu</a></div>
+<script>
+  // GitHub Pages projekta vietnē (…/repo-nosaukums/) saite uz sākumu jāveido no pirmā ceļa segmenta, ja nav pielāgota domēna.
+  if (location.hostname.endsWith("github.io")) { var seg = location.pathname.split("/")[1]; if (seg) document.getElementById("home").href = "/" + seg + "/"; }
+</script>
+</body>
+</html>
