@@ -17,7 +17,7 @@
   --ok: #2f6b4f;
 
   --serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
-  --sans: "Jost", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --sans: "Montserrat", "Segoe UI", system-ui, -apple-system, sans-serif;
 
   --radius: 2px;
   --ease: cubic-bezier(.22, .61, .36, 1);
@@ -28,7 +28,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; font-family: var(--sans); font-weight: 300; font-size: 1.0625rem; line-height: 1.7;
+  margin: 0; font-family: var(--sans); font-weight: 300; font-size: 1rem; line-height: 1.75;
   color: var(--ink); background: var(--ivory); -webkit-font-smoothing: antialiased; overflow-x: hidden;
 }
 img, svg { max-width: 100%; display: block; }
