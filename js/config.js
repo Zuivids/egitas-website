@@ -25,10 +25,10 @@ window.SITE = {
   },
 
   services: [
-    { id: "intro", title: "Iepazīšanās saruna", desc: "Bezmaksas 20 minūšu saruna: mērķi, līmenis un piemērotākais mācīšanās plāns.", price: 0, minutes: 20, tag: "Bezmaksas" },
-    { id: "valoda", title: "Latviešu valoda un literatūra", desc: "Individuālas stundas skolēniem 1.–12. klasei: gramatika, pareizrakstība, lasītprasme, literatūras analīze.", price: 25, minutes: 60 },
-    { id: "eksamens", title: "Sagatavošanās eksāmeniem", desc: "Mērķtiecīga gatavošanās centralizētajam eksāmenam un ieskaitēm — paraugdarbi, stratēģija, atgriezeniskā saite.", price: 28, minutes: 60 },
-    { id: "pieauguso", title: "Latviešu valoda pieaugušajiem", desc: "Saruna, rakstīšana un pārliecība ikdienā un darbā — piemērots arī valsts valodas prasmes apliecināšanai.", price: 30, minutes: 60 },
+    { id: "intro", title: "Iepazīšanās saruna", desc: "Bezmaksas 20 minūšu saruna par mērķiem, līmeni un piemērotāko mācību plānu.", price: 0, minutes: 20, tag: "Bezmaksas" },
+    { id: "valoda", title: "Latviešu valoda un literatūra", desc: "Individuālas stundas 1.–12. klases skolēniem: gramatika, pareizrakstība, lasītprasme un literatūras analīze.", price: 25, minutes: 60 },
+    { id: "eksamens", title: "Sagatavošanās eksāmeniem", desc: "Mērķtiecīga gatavošanās centralizētajam eksāmenam un ieskaitēm: paraugdarbi, stratēģija un atgriezeniskā saite.", price: 28, minutes: 60 },
+    { id: "pieauguso", title: "Latviešu valoda pieaugušajiem", desc: "Runāšana, rakstīšana un pārliecība ikdienā un darbā. Piemērotas arī valsts valodas prasmes apliecināšanai.", price: 30, minutes: 60 },
   ],
 
   formats: [
@@ -43,14 +43,14 @@ window.SITE = {
 
   packages: [
     { name: "Atsevišķa stunda", amount: 25, per: "par 60 min", items: ["Elastīgs laiks", "Klātienē vai tiešsaistē", "Materiāli iekļauti"] },
-    { name: "Mēneša kurss", amount: 92, per: "4 stundas / mēnesī", featured: true, tag: "Izvēlētākais", items: ["Ietaupījums 8 €", "Nemainīgs iknedēļas laiks", "Mājasdarbu atgriezeniskā saite", "Progresa atskaite"] },
-    { name: "Intensīvais kurss", amount: 175, per: "8 stundas", items: ["Eksāmenu sagatavošanai", "Paraugdarbu analīze", "Individuāls plāns", "Atbalsts starp stundām"] },
+    { name: "Mēneša kurss", amount: 92, per: "4 stundas / mēnesī", featured: true, tag: "Populārākais", items: ["Ietaupījums 8 €", "Nemainīgs iknedēļas laiks", "Mājasdarbu atgriezeniskā saite", "Progresa pārskats"] },
+    { name: "Intensīvais kurss", amount: 175, per: "8 stundas", items: ["Sagatavošanās eksāmeniem", "Paraugdarbu analīze", "Individuāls plāns", "Atbalsts starp stundām"] },
   ],
 
   // Atsauksmes: sample = true ir PARAUGTEKSTS. Aizstāt ar īstām (ar vecāku/skolēnu atļauju) un noņemt sample.
   reviews: [
-    { text: "Beidzot bērns ar prieku gatavojas latviešu valodas stundām. Pacietīga, skaidra un ļoti iedvesmojoša pieeja.", by: "Paraugs · vecāki", sample: true },
-    { text: "Eseju rakstīšana no baiļu avota kļuva par manu stiprāko pusi. Katra stunda bija precīza un mērķtiecīga.", by: "Paraugs · 12. klases skolēns", sample: true },
-    { text: "Tiešsaistes stundas ir tikpat personiskas kā klātienē. Ļoti ērti un profesionāli.", by: "Paraugs · pieaugušā skolniece", sample: true },
+    { text: "Beidzot mans bērns ar prieku gatavojas latviešu valodas stundām. Pacietīga, skaidra un ļoti iedvesmojoša pieeja.", by: "Paraugs · vecāki", sample: true },
+    { text: "Eseju rakstīšana no baiļu avota kļuva par manu stiprāko pusi. Katra stunda bija skaidra un mērķtiecīga.", by: "Paraugs · 12. klases skolēns", sample: true },
+    { text: "Tiešsaistes stundas ir tikpat personiskas kā klātienē. Ļoti ērti un profesionāli.", by: "Paraugs · pieaugusī skolniece", sample: true },
   ],
 };

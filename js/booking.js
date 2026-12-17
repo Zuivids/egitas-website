@@ -9,6 +9,7 @@
   state.view.setDate(1);
 
   const fmtDate = (d, o) => new Intl.DateTimeFormat("lv-LV", o).format(d);
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const svc = () => S.services.find((s) => s.id === state.service);
   const fmt = () => S.formats.find((f) => f.id === state.format);
 
@@ -72,7 +73,7 @@
   async function loadSlots() {
     const grid = $("#slotGrid"), title = $("#slotTitle");
     if (!state.date) { title.textContent = "Izvēlieties datumu"; grid.innerHTML = ""; return; }
-    title.textContent = fmtDate(A.parseISO(state.date), { weekday: "long", day: "numeric", month: "long" });
+    title.textContent = cap(fmtDate(A.parseISO(state.date), { weekday: "long", day: "numeric", month: "long" }));
     grid.innerHTML = '<p class="empty">Ielādē…</p>';
     const req = ++slotReq;
     try {
@@ -137,7 +138,7 @@
         .map(([k, v]) => `<div><span>${k}</span><span>${esc(v)}</span></div>`).join("");
       go(5);
     } catch {
-      alert("Neizdevās nosūtīt pieteikumu. Lūdzu, mēģiniet vēlreiz vai sazinieties pa e-pastu.");
+      alert("Neizdevās nosūtīt pieteikumu. Lūdzu, mēģiniet vēlreiz vai sazinieties e-pastā.");
       update();
     }
     btn.disabled = false; update();

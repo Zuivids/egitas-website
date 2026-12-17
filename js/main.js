@@ -77,7 +77,7 @@
     <li><small>E-pasts</small><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></li>
     <li><small>Tālrunis</small><a href="tel:${esc(c.phoneRaw)}">${esc(c.phone)}</a></li>
     <li><small>Klātienē</small><a href="${esc(c.mapUrl)}" target="_blank" rel="noopener">${esc(c.address)}</a></li>
-    <li><small>Pieņemšana</small><span style="font-family:var(--serif);font-size:1.5rem">P.–Pk. 15:00–20:00 · S. 10:00–14:00</span></li>`;
+    <li><small>Pieņemšanas laiks</small><span style="font-family:var(--serif);font-size:1.5rem">P.–Ce. 15:00–20:00 · Pk. 15:00–19:00 · S. 10:00–14:00</span></li>`;
 
   /* Reviews */
   const reviews = S.reviews || [];
@@ -123,9 +123,9 @@
     const btn = $("#cSend"); btn.disabled = true; status.textContent = "Sūta…";
     try {
       await window.API.sendContact({ name: data.name, email: data.email, message: data.message, consent: true });
-      status.textContent = S.apiBase ? "Paldies! Ziņa nosūtīta." : "Paldies! (Demo režīms — ziņa netika nosūtīta.)";
+      status.textContent = S.apiBase ? "Paldies! Ziņa nosūtīta." : "Paldies! (Demonstrācijas režīms – ziņa netika nosūtīta.)";
       cForm.reset();
-    } catch { status.textContent = "Neizdevās nosūtīt. Lūdzu, uzrakstiet uz e-pastu."; }
+    } catch { status.textContent = "Neizdevās nosūtīt. Lūdzu, mēģiniet vēlreiz vai uzrakstiet e-pastā."; }
     btn.disabled = false;
   });
 
