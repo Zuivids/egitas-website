@@ -28,12 +28,12 @@ window.SITE = {
     { id: "intro", title: "Iepazīšanās saruna", desc: "Bezmaksas 20 minūšu saruna par mērķiem, līmeni un piemērotāko mācību plānu.", price: 0, minutes: 20, tag: "Bezmaksas" },
     { id: "valoda", title: "Latviešu valoda un literatūra", desc: "Individuālas stundas 1.–12. klases skolēniem: gramatika, pareizrakstība, lasītprasme un literatūras analīze.", price: 25, minutes: 60 },
     { id: "eksamens", title: "Sagatavošanās eksāmeniem", desc: "Mērķtiecīga gatavošanās centralizētajam eksāmenam un ieskaitēm: paraugdarbi, stratēģija un atgriezeniskā saite.", price: 28, minutes: 60 },
-    { id: "pieauguso", title: "Latviešu valoda pieaugušajiem", desc: "Runāšana, rakstīšana un pārliecība ikdienā un darbā. Piemērotas arī valsts valodas prasmes apliecināšanai.", price: 30, minutes: 60 },
+    { id: "pieauguso", title: "Latviešu valoda pieaugušajiem", desc: "Runāšana, rakstīšana un pārliecība ikdienā un darbā. Noder arī, gatavojoties valsts valodas prasmes pārbaudei.", price: 30, minutes: 60 },
   ],
 
   formats: [
     { id: "klatiene", title: "Klātienē Ventspilī", note: "Mierīga, mājīga vide" },
-    { id: "online", title: "Tiešsaistē", note: "Video zvans no jebkuras vietas" },
+    { id: "online", title: "Tiešsaistē", note: "Videozvans no jebkuras vietas" },
   ],
 
   // Pieņemšanas laiki: 0 = svētdiena … 6 = sestdiena; [pirmā stunda, pēdējā stunda (ieskaitot sākuma laiku)]
