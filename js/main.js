@@ -91,7 +91,7 @@
     <li><small>E-pasts</small><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></li>
     <li><small>Tālrunis</small><a href="tel:${esc(c.phoneRaw)}">${esc(c.phone)}</a></li>
     <li><small>Klātienē</small><a href="${esc(c.mapUrl)}" target="_blank" rel="noopener">${esc(c.address)}</a></li>
-    <li><small>Pieņemšanas laiks</small><span style="font-family:var(--serif);font-size:1.5rem">P.–Ce. 15:00–20:00 · Pk. 15:00–19:00 · S. 10:00–14:00</span></li>`;
+    <li><small>Pieņemšanas laiks</small><span class="hours"><span>P.–Ce. 15:00–20:00</span><span>Pk. 15:00–19:00</span><span>S. 10:00–14:00</span></span></li>`;
 
   /* Reviews */
   const reviews = S.reviews || [];
