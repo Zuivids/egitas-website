@@ -20,10 +20,24 @@
 
   /* Mobile nav */
   const burger = $("#burger"), nav = $("#nav");
-  const setNav = (open) => { nav.classList.toggle("open", open); burger.setAttribute("aria-expanded", open); document.body.style.overflow = open ? "hidden" : ""; };
+  const backdrop = $("#navBackdrop");
+  $("#navContact").innerHTML = `
+    <a href="tel:${esc(S.contact.phoneRaw)}">${esc(S.contact.phone)}</a>
+    <a href="mailto:${esc(S.contact.email)}">${esc(S.contact.email)}</a>`;
+  const setNav = (open) => {
+    nav.classList.toggle("open", open);
+    backdrop.classList.toggle("open", open);
+    document.body.classList.toggle("nav-open", open);
+    burger.setAttribute("aria-expanded", open);
+    document.body.style.overflow = open ? "hidden" : "";
+    // kamēr izvēlne atvērta, pārējā lapa nav fokusējama
+    $$("main, footer, #fab, #cookie").forEach((el) => { el.inert = open; });
+  };
   burger.addEventListener("click", () => setNav(!nav.classList.contains("open")));
+  backdrop.addEventListener("click", () => setNav(false));
   $$("a", nav).forEach((a) => a.addEventListener("click", () => setNav(false)));
-  addEventListener("keydown", (e) => { if (e.key === "Escape") setNav(false); });
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { setNav(false); burger.focus(); } });
+  matchMedia("(min-width: 981px)").addEventListener("change", (e) => { if (e.matches) setNav(false); });
 
   /* Active link */
   const links = $$('.nav a[href^="#"]:not(.btn)');
